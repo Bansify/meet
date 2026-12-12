@@ -12,7 +12,7 @@ export type SessionState = 'checking' | 'signed-in' | 'guest';
 
 /**
  * Reads the Bansify session from Accounts. The cookie lives on .bansify.com, so the call
- * has to carry credentials; a failure is not an error — guests can still join a room.
+ * has to carry credentials; a failure is not an error - guests can still join a room.
  */
 export function useBansifySession(accountsOrigin = 'https://accounts.bansify.com') {
   const [state, setState] = useState<SessionState>('checking');

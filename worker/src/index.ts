@@ -40,7 +40,7 @@ export default {
     const path = url.pathname.replace(/^\/api\/meet/, '');
     const parts = path.split('/').filter(Boolean);
 
-    // /api/meet/rooms — create a room code
+    // /api/meet/rooms - create a room code
     if (parts[0] === 'rooms' && parts.length === 1 && request.method === 'POST') {
       const code = Math.random().toString(36).slice(2, 8).toUpperCase();
       await roomStub(env, code).fetch(new Request('https://room/join', {

@@ -152,7 +152,7 @@ Node Version: 18 or 20`);
             <div>
               <span className="font-semibold text-purple-300">Supabase Integration (Future):</span>
               <p className="mt-0.5 text-neutral-300">
-                Jab aap baad me Supabase connect karenge, tab seedha browser se <code className="text-purple-300">createClient(SUPABASE_URL, ANON_KEY)</code> use kar sakte hain ya Cloudflare Pages Functions use kar sakte hain — tab bhi kisi custom Node/Express server ki zaroorat nahi padegi!
+                Jab aap baad me Supabase connect karenge, tab seedha browser se <code className="text-purple-300">createClient(SUPABASE_URL, ANON_KEY)</code> use kar sakte hain ya Cloudflare Pages Functions use kar sakte hain - tab bhi kisi custom Node/Express server ki zaroorat nahi padegi!
               </p>
             </div>
           </div>
